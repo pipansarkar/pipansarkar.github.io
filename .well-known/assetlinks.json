@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.focustech.aiprompt",
       "sha256_cert_fingerprints": [
-        "BB:CB:8D:53:D9:3B:2A:C7:7D:0F:F9:5E:8E:BD:3F:63:EA:26:8A:BD:A3:3B:8A:83:FC:B2:C2:80:37:84:A3:9A"
+        "BB:CB:8D:53:D9:3B:2A:C7:7D:0F:F9:5E:8E:BD:3F:63:EA:26:8A:BD:A3:3B:8A:83:FC:B2:C2:80:37:84:A3:9A",
+        "07:81:65:81:88:F4:2C:40:26:C0:76:FB:7B:84:03:48:36:A3:5E:9E:27:2A:A4:D7:8F:41:E5:67:62:51:CD:F6"
       ]
     }
   }
